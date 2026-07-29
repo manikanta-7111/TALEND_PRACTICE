@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:TalendMetadata="http://www.talend.org/metadata/connection/2010" xmlns:orgomg.cwm.resource.relational="http:///orgomg/cwm/resource/relational.ecore">
+  <TalendMetadata:DatabaseConnection xmi:id="_zn3n0GuwEfGVI-X-aXChRw" name="Talend_Database" id="_llcO4GuwEfGVI-X-aXChRw" label="Talend_Database" dataPackage="_zqv8sGuwEfGVI-X-aXChRw _zqv8sWuwEfGVI-X-aXChRw _zqv8smuwEfGVI-X-aXChRw _zqv8s2uwEfGVI-X-aXChRw _zqv8tGuwEfGVI-X-aXChRw _zqv8tWuwEfGVI-X-aXChRw _zqv8tmuwEfGVI-X-aXChRw _zqv8t2uwEfGVI-X-aXChRw _zqv8uGuwEfGVI-X-aXChRw _zqv8uWuwEfGVI-X-aXChRw _zqv8umuwEfGVI-X-aXChRw _zqv8u2uwEfGVI-X-aXChRw _zqv8vGuwEfGVI-X-aXChRw _zqv8vWuwEfGVI-X-aXChRw _zqv8vmuwEfGVI-X-aXChRw _zqv8v2uwEfGVI-X-aXChRw" DatabaseType="Oracle with service name" DriverClass="oracle.jdbc.OracleDriver" URL="jdbc:oracle:thin:@(description=(address=(protocol=tcp)(host=localhost)(port=1521))(connect_data=(service_name=XE)))" dbVersionString="ORACLE_18" Port="1521" Username="system" Password="enc:system.encryption.key.v1:h9HWWtd77sju/nxFv4N7onuXVzkB6FCgdTXJmrZr20o=" ServerName="localhost" DatasourceName="" FileFieldName="" SID="XE" SqlSynthax="" StringQuote="" NullChar="" DbmsId="oracle_id" ProductId="ORACLE" AdditionalParams="" StandardSQL="true" SQLMode="false" UiSchema="">
+    <taggedValue xmi:id="_zn3n0WuwEfGVI-X-aXChRw" tag="Is Conn Need Reload" value="false"/>
+    <taggedValue xmi:id="_zoWI8GuwEfGVI-X-aXChRw" tag="package filter" value=""/>
+    <taggedValue xmi:id="_zoeEwGuwEfGVI-X-aXChRw" tag="Status" value=""/>
+    <taggedValue xmi:id="_zoeEwWuwEfGVI-X-aXChRw" tag="Version" value="0.1"/>
+    <taggedValue xmi:id="_zoeEwmuwEfGVI-X-aXChRw" tag="Purpose" value=""/>
+    <taggedValue xmi:id="_zoeEw2uwEfGVI-X-aXChRw" tag="Description" value=""/>
+    <taggedValue xmi:id="_zoeExGuwEfGVI-X-aXChRw" tag="Author" value=""/>
+    <taggedValue xmi:id="_zoeExWuwEfGVI-X-aXChRw" tag="otherParameter"/>
+    <taggedValue xmi:id="_zpA3UGuwEfGVI-X-aXChRw" tag="DB ProductName" value="Oracle"/>
+    <taggedValue xmi:id="_zpA3UWuwEfGVI-X-aXChRw" tag="DB ProductVersion" value="Oracle Database 11g Express Edition Release 11.2.0.2.0 - 64bit Production"/>
+    <taggedValue xmi:id="_zpA3UmuwEfGVI-X-aXChRw" tag="DB IdentifierQuoteString" value="&quot;"/>
+    <parameters xmi:id="_zn3n0muwEfGVI-X-aXChRw" key="CONN_PARA_KEY_USERNAME" value="system"/>
+  </TalendMetadata:DatabaseConnection>
+  <orgomg.cwm.resource.relational:Schema xmi:id="_zqv8sGuwEfGVI-X-aXChRw" name="ANONYMOUS" dataManager="_zn3n0GuwEfGVI-X-aXChRw"/>
+  <orgomg.cwm.resource.relational:Schema xmi:id="_zqv8sWuwEfGVI-X-aXChRw" name="APEX_040000" dataManager="_zn3n0GuwEfGVI-X-aXChRw"/>
+  <orgomg.cwm.resource.relational:Schema xmi:id="_zqv8smuwEfGVI-X-aXChRw" name="APEX_PUBLIC_USER" dataManager="_zn3n0GuwEfGVI-X-aXChRw"/>
+  <orgomg.cwm.resource.relational:Schema xmi:id="_zqv8s2uwEfGVI-X-aXChRw" name="APPQOSSYS" dataManager="_zn3n0GuwEfGVI-X-aXChRw"/>
+  <orgomg.cwm.resource.relational:Schema xmi:id="_zqv8tGuwEfGVI-X-aXChRw" name="CTXSYS" dataManager="_zn3n0GuwEfGVI-X-aXChRw"/>
+  <orgomg.cwm.resource.relational:Schema xmi:id="_zqv8tWuwEfGVI-X-aXChRw" name="DBSNMP" dataManager="_zn3n0GuwEfGVI-X-aXChRw"/>
+  <orgomg.cwm.resource.relational:Schema xmi:id="_zqv8tmuwEfGVI-X-aXChRw" name="DIP" dataManager="_zn3n0GuwEfGVI-X-aXChRw"/>
+  <orgomg.cwm.resource.relational:Schema xmi:id="_zqv8t2uwEfGVI-X-aXChRw" name="FLOWS_FILES" dataManager="_zn3n0GuwEfGVI-X-aXChRw"/>
+  <orgomg.cwm.resource.relational:Schema xmi:id="_zqv8uGuwEfGVI-X-aXChRw" name="HR" dataManager="_zn3n0GuwEfGVI-X-aXChRw"/>
+  <orgomg.cwm.resource.relational:Schema xmi:id="_zqv8uWuwEfGVI-X-aXChRw" name="MDSYS" dataManager="_zn3n0GuwEfGVI-X-aXChRw"/>
+  <orgomg.cwm.resource.relational:Schema xmi:id="_zqv8umuwEfGVI-X-aXChRw" name="ORACLE_OCM" dataManager="_zn3n0GuwEfGVI-X-aXChRw"/>
+  <orgomg.cwm.resource.relational:Schema xmi:id="_zqv8u2uwEfGVI-X-aXChRw" name="OUTLN" dataManager="_zn3n0GuwEfGVI-X-aXChRw"/>
+  <orgomg.cwm.resource.relational:Schema xmi:id="_zqv8vGuwEfGVI-X-aXChRw" name="SYS" dataManager="_zn3n0GuwEfGVI-X-aXChRw"/>
+  <orgomg.cwm.resource.relational:Schema xmi:id="_zqv8vWuwEfGVI-X-aXChRw" name="SYSTEM" dataManager="_zn3n0GuwEfGVI-X-aXChRw"/>
+  <orgomg.cwm.resource.relational:Schema xmi:id="_zqv8vmuwEfGVI-X-aXChRw" name="XDB" dataManager="_zn3n0GuwEfGVI-X-aXChRw"/>
+  <orgomg.cwm.resource.relational:Schema xmi:id="_zqv8v2uwEfGVI-X-aXChRw" name="XS$NULL" dataManager="_zn3n0GuwEfGVI-X-aXChRw"/>
+</xmi:XMI>
